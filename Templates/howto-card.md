@@ -1,7 +1,9 @@
 ---
 type: howto
 tags:
-created:
+description: 
+generated_by: 
+generated_at: {{date:YYYY-MM-DD}}T{{time:HH:mm:ss}}
 ---
 # 方法标题
 

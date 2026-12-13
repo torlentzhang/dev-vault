@@ -1,9 +1,11 @@
 ---
 type: literature
 tags:
-created:
+description: 
+generated_by: 
+generated_at: {{date:YYYY-MM-DD}}T{{time:HH:mm:ss}}
 source: （书名 / 文章标题 / 视频链接）
-author:
+source_author: 
 ---
 # 来源标题
 
